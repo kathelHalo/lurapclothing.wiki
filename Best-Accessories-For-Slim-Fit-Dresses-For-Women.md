@@ -1,6 +1,6 @@
 It is practically impossible to ignore the role of accessories while dressing up for any occasion; the right ones can actually take your ensemble a notch higher. When it comes to women dresses slim fit, accessories are of great significance as they can give your confidence the much-needed boost. With bodycon outfits, you have to be sure that the dress does not highlight the loose skin here and there. This is where you can make smart use of accessories to take attention off from the problem areas. Let’s check out the best accessories for [slim fit dresses for women](https://www.lurap.com/women/dress/slim-fit-dresses):
 
-**## Sheer Tights**
+## **Sheer Tights**
 
 Even the simplest of these outfits can be instantly formalized by teaming them with sexy, sheer tights. You can opt for printed or patterned stockings to transform a day wear slim fit dress into one of the most happening [women’s cocktail dresses](https://www.lurap.com/women/dress/cocktail-dresses). Warm leggings can make a good replacement for sheer tights if you want to carry these dresses to your winter wardrobe.
 
